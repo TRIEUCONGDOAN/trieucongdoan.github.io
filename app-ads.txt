@@ -1388,6 +1388,8 @@ ironsrc.com, 382716 , DIRECT
 #inmobi 
 #inmobi.com, ef6aeedd02ed47729aa1b8fe1ce7e677, DIRECT, 83e75a7ae333ca9d
 #Unity
+playdigo.com, 1965, RESELLER
+undertone.com, 4325, RESELLER
 monetrix.ai, 10761, RESELLER
 smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
 start.io, 131192070, RESELLER
